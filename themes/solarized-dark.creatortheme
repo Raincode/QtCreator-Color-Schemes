@@ -1,7 +1,7 @@
 [General]
 ThemeName=Solarized Dark
 PreferredStyles=Fusion
-DefaultTextEditorColorScheme=creator-dark.xml
+DefaultTextEditorColorScheme=solarized-dark.xml
 
 [Palette]
 shadowBackground=ff00212B
